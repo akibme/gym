@@ -1,0 +1,362 @@
+/* ===============================
+   GOOGLE FONT & RESET
+================================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f0f0f;
+    color:#ffffff;
+    line-height:1.6;
+}
+img{
+    max-width:100%;
+}
+a{
+    text-decoration:none;
+    color:#fff;
+}
+ul{
+    list-style:none;
+}
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+/* ===============================
+   HEADER
+================================= */
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+    transition:.3s;
+}
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:80px;
+}
+.logo{
+    font-size:2rem;
+    font-weight:700;
+    letter-spacing:1px;
+}
+.logo span{
+    color:#ff3d00;
+}
+nav ul{
+    display:flex;
+    gap:35px;
+}
+nav ul li a{
+    transition:.3s;
+    font-weight:500;
+}
+nav ul li a:hover{
+    color:#ff3d00;
+}
+#menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+/* ===============================
+   HERO
+================================= */
+.hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(to right,
+    rgba(0,0,0,.82),
+    rgba(0,0,0,.45),
+    rgba(0,0,0,.15)),
+    url("images/hero.jpg");
+    background-size:cover;
+    background-position:center center;
+    background-repeat:no-repeat;
+}
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+    rgba(0,0,0,.20),
+    rgba(0,0,0,.45));
+}
+.hero .container{
+    position:relative;
+    z-index:5;
+}
+.hero-content{
+    max-width:620px;
+}
+.hero-subtitle{
+    display:inline-block;
+    color:#ff3d00;
+    letter-spacing:3px;
+    font-weight:700;
+    margin-bottom:20px;
+    text-transform:uppercase;
+}
+.hero h1{
+    font-size:72px;
+    line-height:1.1;
+    margin-bottom:25px;
+    font-weight:800;
+}
+.hero h1 span{
+    color:#ff3d00;
+}
+.hero p{
+    font-size:18px;
+    color:#d5d5d5;
+    margin-bottom:40px;
+    line-height:1.8;
+}
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff3d00;
+    color:#fff;
+    border-radius:50px;
+    transition:.35s;
+    font-weight:600;
+}
+.btn:hover{
+    background:#ffffff;
+    color:#111;
+    transform:translateY(-4px);
+}
+.btn-outline{
+    background:transparent;
+    border:2px solid #ffffff;
+}
+.btn-outline:hover{
+    background:#ffffff;
+    color:#111;
+}
+/* ===============================
+   SECTIONS
+================================= */
+section{
+    padding:100px 0;
+}
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+.section-title h2{
+    font-size:2.8rem;
+    margin-bottom:15px;
+}
+.section-title p{
+    color:#bbbbbb;
+    max-width:800px;
+    margin:auto;
+}
+/* ===============================
+   ABOUT
+================================= */
+.about{
+    background:#161616;
+}
+/* ===============================
+   CARD GRID
+================================= */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+.card{
+    background:#1b1b1b;
+    border-radius:20px;
+    padding:40px 30px;
+    text-align:center;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.05);
+}
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 40px rgba(255,61,0,.25);
+}
+.card i{
+    font-size:55px;
+    color:#ff3d00;
+    margin-bottom:25px;
+}
+.card h3{
+    margin-bottom:15px;
+    font-size:1.5rem;
+}
+.card p{
+    color:#cfcfcf;
+}
+/* ===============================
+   PRICING
+================================= */
+.pricing{
+    background:#161616;
+}
+.pricing .card h2{
+    color:#ff3d00;
+    font-size:2.5rem;
+    margin:10px 0;
+}
+/* ===============================
+   CONTACT
+================================= */
+form{
+    max-width:700px;
+    margin:auto;
+}
+form input,
+form textarea{
+    width:100%;
+    padding:18px;
+    margin-bottom:20px;
+    background:#1d1d1d;
+    border:none;
+    color:#fff;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+textarea{
+    min-height:180px;
+    resize:vertical;
+}
+form button{
+    border:none;
+    cursor:pointer;
+}
+/* ===============================
+   FOOTER
+================================= */
+footer{
+    background:#080808;
+    padding:30px;
+    text-align:center;
+    color:#aaaaaa;
+}
+/* ===============================
+   ANIMATION
+================================= */
+.card,
+.section-title,
+.hero-content{
+    animation:fadeUp .8s ease;
+}
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* ===============================
+   RESPONSIVE
+================================= */
+@media(max-width:900px){
+    nav{
+        position:absolute;
+        top:80px;
+        left:-100%;
+        width:100%;
+        background:#111;
+        transition:.4s;
+    }
+    nav.active{
+        left:0;
+    }
+    nav ul{
+        flex-direction:column;
+        padding:30px 0;
+        text-align:center;
+    }
+    nav ul li{
+        margin:18px 0;
+    }
+    #menu-btn{
+        display:block;
+    }
+    .hero h1{
+        font-size:2.8rem;
+    }
+    .hero p{
+        font-size:1rem;
+    }
+}
+@media(max-width:600px){
+    .hero h1{
+        font-size:2.2rem;
+    }
+    .section-title h2{
+        font-size:2rem;
+    }
+    .btn{
+        padding:13px 28px;
+    }
+}
+/* Scroll Reveal */
+.hidden{
+    opacity:0;
+    transform:translateY(60px);
+    transition:all .8s ease;
+}
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+/* Active Navigation */
+nav a.active{
+    color:#ff3d00;
+}
+/* Scroll To Top Button */
+#topBtn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#ff3d00;
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+    opacity:0;
+    visibility:hidden;
+    transition:.3s;
+    z-index:999;
+}
+#topBtn.show{
+    opacity:1;
+    visibility:visible;
+}
+#topBtn:hover{
+    transform:translateY(-5px);
+}
